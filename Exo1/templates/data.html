@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Données Persons</title>
+</head>
+<body>
+    <h1>Contenu de Persons (Exo 1)</h1>
+    <!-- table : tableau, border est un attribut (ch.2, slides 115 et 89) -->
+    <table border="1">
+        <tr>
+            <!-- th : cellule d'en-tête (ch.2, slide 117) -->
+            <th>N°</th>
+            <th>Nom</th>
+            <th>Prénom</th>
+            <th>Points</th>
+        </tr>
+        <!-- Boucle de la template Jinja (ch.6, slides 136 et 140) -->
+        {% for p in persons %}
+        <tr>
+            <!-- td : une cellule ; les doubles accolades affichent la valeur (ch.6, slides 128 et 140) -->
+            <td>{{ p.id }}</td>
+            <td>{{ p.nom }}</td>
+            <td>{{ p.prenom }}</td>
+            <td>{{ p.points }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

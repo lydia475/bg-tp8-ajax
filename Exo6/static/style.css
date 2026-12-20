@@ -1,0 +1,194 @@
+/* Police par défaut (slide 14) */
+body {
+    font-family: Calibri, Arial, sans-serif;
+}
+
+/* Conteneur principal (slide 12) */
+#table_container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* Marge extérieure haute (slide 24) */
+    margin-top: 30px;
+}
+
+/* Le formulaire d'édition a le même style que le formulaire d'ajout (TP slide 76 ; slides 12, 24) */
+#form_container, #form_edit_container {
+    width: 700px;
+    background-color: #f1f3f5;
+    /* Bordure et coins arrondis (slide 24) */
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    /* Espacement intérieur et largeur totale (slide 24) */
+    padding: 10px 15px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Sans cette règle, display:flex ci-dessus empêche l'attribut hidden de cacher les formulaires (TP slide 76 ; slide 13) */
+#form_container[hidden], #form_edit_container[hidden] {
+    display: none;
+}
+
+/* Sélecteurs par classe (slide 11) */
+.form_group {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.form_label {
+    width: auto;
+    font-weight: bold;
+    color: #333;
+}
+
+.form_field {
+    width: 115px; 
+    padding: 5px 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* Champs plus étroits dans le formulaire d'édition pour tenir sur 700px (TP slide 76 ; slide 13) */
+#form_edit_container .form_field {
+    width: 85px;
+}
+#form_edit_id {
+    width: 35px;
+}
+
+/* Tableau HTML en CSS (slide 29) */
+table {
+    /* Fusion des bordures (slide 29) */
+    border-collapse: collapse;
+    width: 700px;
+    background-color: #ffffff;
+    /* Ombre portée (slide 24) */
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 15px;
+}
+
+/* En-têtes de tableau (slide 29) */
+th {
+    background-color: #007acc;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Cellules de tableau (slide 29) */
+td {
+    padding: 8px;
+    border: 1px solid #ddd;
+}
+
+/* Alignement des colonnes (slide 29) */
+.col_number {
+    text-align: center;
+    width: 50px;
+}
+
+.col_text {
+    text-align: left;
+}
+
+/* Largeur modifiée (TP slide 73 ; slide 29) */
+.col_chkbox {
+    text-align: center;
+    width: 5%;
+}
+
+/* Nouvelle colonne Edit (TP slide 73 ; slide 29) */
+.col_edit {
+    text-align: center;
+    width: 10%;
+}
+
+/* Bandeau récapitulatif (slide 12, 24) */
+#container_summary {
+    width: 700px;
+    background-color: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 10px 15px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Sélecteur descendant (slide 13) */
+#container_summary p {
+    margin: 0;
+}
+
+/* Conteneur boutons (slide 12) */
+#container_btn {
+    display: flex;
+    gap: 10px;
+}
+
+/* Bouton Ajouter + état :hover (slide 15) */
+.btn-add {
+    background-color: #28a745;
+    color: white;
+    padding: 6px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    align-self: center;
+    margin-top: 0;
+}
+.btn-add:hover {
+    background-color: #218838;
+}
+
+/* Bouton Consolider + :hover (slide 15) */
+.btn-consol {
+    background-color: #ffc107;
+    color: #333;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+.btn-consol:hover {
+    background-color: #e0a800;
+}
+
+/* Bouton Supprimer + :hover (slide 15) */
+.btn-del {
+    background-color: #dc3545;
+    color: white;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+.btn-del:hover {
+    background-color: #c82333;
+}
+
+/* Bouton Actualiser (TP slide 47 ; slide 15) */
+.btn-actualiser {
+    background-color: black;
+    height: 32px;
+    cursor: pointer;
+    border: 0px;
+    color: white;
+    font-weight: bold;
+}

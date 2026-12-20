@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Exo 2 - Single Page App</title>
+</head>
+<body>
+    <h1>Bienvenue sur Single Page App (Exo 2)</h1>
+    <!-- onclick : événement attaché au bouton (ch.4, slides 15 à 18 ; ch.8, slide 71) -->
+    <button onclick="getData()">Obtenir les données</button>
+
+    <!-- Liaison avec script.js du dossier static (ch.6 Flask, slide 115) -->
+    <script src="{{url_for('static', filename='script.js')}}"></script>
+</body>
+</html>

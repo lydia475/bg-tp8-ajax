@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>TP4 - Étape 6 : Suppression des lignes sélectionnées</title>
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div id="table_container">
+        
+    
+        <div id="form_container">
+            <div class="form_group">
+                <label class="form_label">Nom :</label>
+                <input type="text" id="form_nom" class="form_field"/>
+            </div>
+            <div class="form_group">
+                <label class="form_label">Prénom :</label>
+                <input type="text" id="form_prenom" class="form_field"/>
+            </div>
+            <div class="form_group">
+                <label class="form_label">Points :</label>
+                <input type="number" id="form_points" class="form_field"/>
+            </div>
+            <button class="btn-add" onclick="doNewData()">Ajouter</button>
+            <!-- Bouton Actualiser (TP slide 47) -->
+            <button class="btn-actualiser" onclick="actualiser()">Actualiser</button>
+        </div>
+        <!-- Tableau HTML (slide 29) -->
+        <table>
+            <thead>
+                <tr>
+                    <th class="col_number">N°</th>
+                    <th class="col_text">Nom</th>
+                    <th class="col_text">Prénom</th>
+                    <th class="col_number">Points</th>
+                    <th class="col_chkbox">Select</th>
+                </tr>
+            </thead>
+            <tbody>
+              
+            </tbody>
+        </table>
+
+        
+        <div id="container_summary">
+            <p id="p1">0 ligne(s)</p>
+            <p id="p2"></p>
+            <p id="p3">Total point(s) = 0</p>
+        </div>
+
+        <!-- Boutons d'action (slide 12) -->
+        <div id="container_btn">
+            <button class="btn-consol" onclick="consoleTableau()">Console Tableau</button>
+            <button class="btn-del" onclick="deleteRow()">Supprimer</button>
+        </div>
+    </div>
+
+    
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
